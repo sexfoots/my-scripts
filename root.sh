@@ -4,7 +4,7 @@
 [[ $(id -u) != 0 ]] && echo -e "\033[31m 必须以root方式运行脚本，可以输入 sudo -i 后重新下载运行 \033[0m" && exit 1
 
 # 1. 固定 root 密码为 Aa5411521
-password="Aa5411521"
+password="Aa5411521..."
 
 # 2. 强制修改 root 密码
 echo "root:$password" | chpasswd
